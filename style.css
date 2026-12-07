@@ -1,0 +1,8 @@
+:root { color-scheme: light; font-family: system-ui, "Noto Sans Arabic", sans-serif; background:#f3f6ef; color:#1c302d }
+body { margin:0; line-height:1.65 }
+main { margin:36px auto; padding:clamp(20px,5vw,46px); max-width:760px; background:#fff; border:1px solid #d7e1d8; border-radius:24px }
+h1,h2 { line-height:1.35 }
+a { color:#215d45; text-underline-offset:3px; overflow-wrap:anywhere }
+nav { display:flex; flex-wrap:wrap; gap:14px }
+section[dir="rtl"] { border-top:1px solid #d7e1d8; margin-top:32px; padding-top:22px }
+a.button { display:inline-block; background:#204936; color:#fff; border-radius:10px; padding:8px 16px }
